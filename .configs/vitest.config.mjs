@@ -1,6 +1,16 @@
 /**
+ *
  *	@Project: @cldmv/digby-ext-encrypted
- *	@Filename: /.configs/vitest.config.mjs
+ *	@Filename: .configs/vitest.config.mjs
+ *	@Date: 2026-11-21T23:50:57-08:00 (1795333857)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-20T15:08:53-08:00 (1797808133)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
  */
 
 import { defineConfig } from "vitest/config";

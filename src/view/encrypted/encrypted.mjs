@@ -1,3 +1,18 @@
+/**
+ *
+ *	@Project: @cldmv/digby-ext-encrypted
+ *	@Filename: src/view/encrypted/encrypted.mjs
+ *	@Date: 2026-10-31T21:58:56-07:00 (1793509136)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-20T15:08:55-08:00 (1797808135)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
 /*
  * @cldmv/digby-ext-encrypted — the RENDERER half's root leaf. The presence of src/view/ opts
  * this package into COMPOSED views: rummage mounts this folder on the app's
